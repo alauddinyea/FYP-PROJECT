@@ -1,0 +1,5 @@
+# Keep exact bytes: docs/a01_scope.md locks SHA-256 hashes of source files.
+# Windows scripts must keep CRLF line endings (cmd.exe labels and goto).
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
