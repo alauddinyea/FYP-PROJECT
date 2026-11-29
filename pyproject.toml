@@ -1,0 +1,14 @@
+[project]
+name = "voice-auth"
+version = "0.3.0"
+description = "Voice Biometric Authentication System with Anti-Spoofing Detection (FYP research prototype)"
+requires-python = ">=3.10,<3.14"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = [
+    "ignore::DeprecationWarning:numba.*",
+    # Raised inside Keras' TensorFlow backend (np.array(x) on tensors), not project code.
+    "ignore:__array__ implementation doesn't accept a copy keyword:DeprecationWarning",
+]

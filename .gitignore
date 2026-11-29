@@ -1,0 +1,32 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+*.egg-info/
+
+# Runtime data: personal/biometric data must never be committed
+data/*
+!data/README.md
+logs/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+
+# Audio recordings and datasets
+*.wav
+*.flac
+*.ogg
+*.mp3
+
+# Trained models and evaluation outputs (large / regenerable)
+artifacts/*
+!artifacts/README.md
+*.keras
+*.h5
+*.weights.h5
